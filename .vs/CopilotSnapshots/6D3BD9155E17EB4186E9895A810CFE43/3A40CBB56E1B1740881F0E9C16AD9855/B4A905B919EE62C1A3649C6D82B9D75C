@@ -1,0 +1,93 @@
+﻿<%@ Page Title="Menu" Language="C#" MasterPageFile="~/Site.Master" AutoEventWireup="true" CodeBehind="Menu.aspx.cs" Inherits="MealoraFastFoods.Menu" %>
+<asp:Content ID="Content1" ContentPlaceHolderID="MainContent" runat="server">
+    <div class="container my-4">
+        <div class="heading_container heading_center"><h2>Our Full Menu</h2></div>
+        <ul class="filters_menu list-inline text-center" id="categoryFilter">
+            <li class="active list-inline-item" data-filter="*"><a href="Menu.aspx">All</a></li>
+            <asp:Repeater ID="CategoriesRepeater" runat="server">
+                <ItemTemplate>
+                    <li class="list-inline-item" data-filter='.<%# ((string)Eval("CategoryName")).ToLower().Replace(" ", "-") %>'><a href='Menu.aspx?category=<%# Eval("CategoryID") %>' class="category-link"><%# Eval("CategoryName") %></a></li>
+                </ItemTemplate>
+            </asp:Repeater>
+        </ul>
+        <div class="row grid">
+            <asp:Repeater ID="MenuItemsRepeater" runat="server">
+                <ItemTemplate>
+                    <div class='col-sm-6 col-lg-4 all <%# ((string)Eval("CategoryName")).ToLower().Replace(" ", "-") %> mb-4'>
+                        <div class="box">
+                            <div class="img-box"><img src='<%# Eval("ImageURL") %>' alt='<%# Eval("ItemName") %>' style="width:100%; height:180px; object-fit:cover; border-radius:1rem 1rem 0 0;"></div>
+                            <div class="detail-box p-3">
+                                <h5><%# Eval("ItemName") %></h5>
+                                <p><%# Eval("Description") %></p>
+                                <div class="options d-flex justify-content-between align-items-center">
+                                    <h6 class="total-price">UGX <%# Eval("Price", "{0:N0}") %></h6>
+                                    <div class="input-group" style="width: 110px;">
+                                        <asp:TextBox ID="QuantityBox" runat="server" Text="1" CssClass="form-control text-center" style="width:50px; margin-right:5px;" />
+                                        <asp:LinkButton ID="AddToCartBtn" runat="server" CommandArgument='<%# Eval("ItemID") %>' OnClick="AddToCart_Click" CssClass="btn-gold btn-sm" ToolTip="Add to Cart">
+                                            <i class="fa fa-shopping-cart"></i>
+                                        </asp:LinkButton>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </ItemTemplate>
+            </asp:Repeater>
+        </div>
+    </div>
+    <style>
+        /* Category link hover/active styles */
+        .filters_menu .list-inline-item a {
+            color: #333;
+            padding: .4rem .9rem;
+            display: inline-block;
+            border-radius: .25rem;
+            transition: background .15s, color .15s;
+        }
+        .filters_menu .list-inline-item a:hover {
+            background: #d69e2e;
+            color: #fff;
+            text-decoration: none;
+        }
+        .filters_menu .list-inline-item.active a {
+            background: #c27712;
+            color: #fff;
+        }
+    </style>
+    <script src="https://unpkg.com/isotope-layout@3.0.4/dist/isotope.pkgd.min.js"></script>
+    <script>
+        $(document).ready(function () {
+            var $grid = $('.grid').isotope({ itemSelector: '.col-sm-6', layoutMode: 'fitRows' });
+
+            // Initialize active state from server querystring if any
+            var initialFilter = '*';
+            var urlParams = new URLSearchParams(window.location.search);
+            if (urlParams.has('category')) {
+                // find the li that has an anchor with matching href ending with the category id
+                var cat = urlParams.get('category');
+                var $anchor = $("#categoryFilter a[href*='category=" + cat + "']");
+                if ($anchor.length) {
+                    $('#categoryFilter li').removeClass('active');
+                    $anchor.closest('li').addClass('active');
+                    initialFilter = $anchor.closest('li').attr('data-filter') || '*';
+                }
+            }
+            $grid.isotope({ filter: initialFilter });
+
+            // Bind click for client-side filtering; allow graceful fallback to server if JS disabled
+            $('#categoryFilter').on('click', 'li a', function (e) {
+                e.preventDefault();
+                $('#categoryFilter li').removeClass('active');
+                $(this).closest('li').addClass('active');
+                var filterValue = $(this).closest('li').attr('data-filter') || '*';
+                $grid.isotope({ filter: filterValue });
+                // update browser URL without reloading
+                var href = $(this).attr('href');
+                if (history && history.replaceState) {
+                    history.replaceState(null, '', href);
+                }
+                return false;
+            });
+        });
+    </script>
+</asp:Content>

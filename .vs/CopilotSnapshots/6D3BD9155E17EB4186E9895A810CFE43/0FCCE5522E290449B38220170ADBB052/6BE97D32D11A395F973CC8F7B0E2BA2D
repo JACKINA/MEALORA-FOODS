@@ -1,0 +1,63 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Web.UI.WebControls;
+using MealoraFastFoods.DAL;
+using MealoraFastFoods.Models;
+
+namespace MealoraFastFoods
+{
+    public partial class Cart : System.Web.UI.Page
+    {
+        private CartDAL cartDAL = new CartDAL();
+
+        protected void Page_Load(object sender, EventArgs e)
+        {
+            if (!IsPostBack) LoadCart();
+        }
+
+        private void LoadCart()
+        {
+            List<CartItem> items = cartDAL.GetCartItems(Session.SessionID);
+            CartGridView.DataSource = items;
+            CartGridView.DataBind();
+            UpdateTotal();
+        }
+
+        private void UpdateTotal()
+        {
+            decimal subtotal = cartDAL.GetCartTotal(Session.SessionID);
+            decimal delivery = 5000m;
+            decimal tax = subtotal * 0.10m;
+            decimal grandTotal = subtotal + delivery + tax;
+            SubtotalLabel.Text = subtotal.ToString("N0");
+            TaxLabel.Text = tax.ToString("N0");
+            TotalLabel.Text = grandTotal.ToString("N0");
+        }
+
+        protected void CartGridView_RowCommand(object sender, GridViewCommandEventArgs e)
+        {
+            int index = Convert.ToInt32(e.CommandArgument);
+            GridViewRow row = CartGridView.Rows[index];
+            int itemId = Convert.ToInt32(((HiddenField)row.FindControl("ItemIDHidden")).Value);
+            if (e.CommandName == "RemoveItem")
+                cartDAL.RemoveFromCart(Session.SessionID, itemId);
+            else if (e.CommandName == "UpdateItem")
+            {
+                int newQty = Convert.ToInt32(((TextBox)row.FindControl("QuantityBox")).Text);
+                if (newQty > 0) cartDAL.UpdateCartItemQuantity(Session.SessionID, itemId, newQty);
+                else cartDAL.RemoveFromCart(Session.SessionID, itemId);
+            }
+            LoadCart();
+        }
+
+        protected void CartGridView_RowDataBound(object sender, GridViewRowEventArgs e) { }
+
+        protected void CheckoutBtn_Click(object sender, EventArgs e)
+        {
+            if (Session["User"] == null)
+                Response.Redirect("Login.aspx?returnUrl=Checkout.aspx");
+            else
+                Response.Redirect("Checkout.aspx");
+        }
+    }
+}

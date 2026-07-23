@@ -1,0 +1,712 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|solutionrelative:MealoraFastFoods\\Default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|c:\\users\\jackina\\music\\workkk\\azabe jackina\u0027s reallife project -uvt333u25mpcse0236\\mealorafastfoods\\mealorafastfoods\\menu.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|solutionrelative:mealorafastfoods\\menu.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Admin\\ManageOrders.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|solutionrelative:MealoraFastFoods\\Admin\\ManageOrders.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Admin\\ManageOrders.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|solutionrelative:MealoraFastFoods\\Admin\\ManageOrders.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\MyOrders.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|solutionrelative:MealoraFastFoods\\MyOrders.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\MyOrders.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|solutionrelative:MealoraFastFoods\\MyOrders.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Admin\\OrderDetails.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|solutionrelative:MealoraFastFoods\\Admin\\OrderDetails.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Admin\\OrderDetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|solutionrelative:MealoraFastFoods\\Admin\\OrderDetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\OrderDetails.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|solutionrelative:MealoraFastFoods\\OrderDetails.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\OrderDetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|solutionrelative:MealoraFastFoods\\OrderDetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Site.Master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|solutionrelative:MealoraFastFoods\\Site.Master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Logout.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|solutionrelative:MealoraFastFoods\\Logout.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Site.Master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|solutionrelative:MealoraFastFoods\\Site.Master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Logout.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|solutionrelative:MealoraFastFoods\\Logout.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Admin\\AddEditMenuItem.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|solutionrelative:MealoraFastFoods\\Admin\\AddEditMenuItem.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Models\\CartItem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|solutionrelative:MealoraFastFoods\\Models\\CartItem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Admin\\ManageMenu.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|solutionrelative:MealoraFastFoods\\Admin\\ManageMenu.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\DAL\\UserDAL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|solutionrelative:MealoraFastFoods\\DAL\\UserDAL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Admin\\ManageMenu.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|solutionrelative:MealoraFastFoods\\Admin\\ManageMenu.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Admin\\AddEditMenuItem.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|solutionrelative:MealoraFastFoods\\Admin\\AddEditMenuItem.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Cart.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|solutionrelative:MealoraFastFoods\\Cart.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\DAL\\MenuDAL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|solutionrelative:MealoraFastFoods\\DAL\\MenuDAL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Register.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|solutionrelative:MealoraFastFoods\\Register.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Register.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|solutionrelative:MealoraFastFoods\\Register.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\OrderConfirmation.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|solutionrelative:MealoraFastFoods\\OrderConfirmation.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\OrderConfirmation.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|solutionrelative:MealoraFastFoods\\OrderConfirmation.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Menu.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|solutionrelative:MealoraFastFoods\\Menu.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|solutionrelative:MealoraFastFoods\\Login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|solutionrelative:MealoraFastFoods\\Login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Checkout.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|solutionrelative:MealoraFastFoods\\Checkout.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Checkout.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|solutionrelative:MealoraFastFoods\\Checkout.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Cart.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|solutionrelative:MealoraFastFoods\\Cart.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\About.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|solutionrelative:MealoraFastFoods\\About.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Models\\User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|solutionrelative:MealoraFastFoods\\Models\\User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Models\\Order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|solutionrelative:MealoraFastFoods\\Models\\Order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Models\\Category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|solutionrelative:MealoraFastFoods\\Models\\Category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\DAL\\OrderDAL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|solutionrelative:MealoraFastFoods\\DAL\\OrderDAL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\DAL\\DatabaseHelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|solutionrelative:MealoraFastFoods\\DAL\\DatabaseHelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\DAL\\CartDAL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|solutionrelative:MealoraFastFoods\\DAL\\CartDAL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Admin\\Default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|solutionrelative:MealoraFastFoods\\Admin\\Default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Admin\\Default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|solutionrelative:MealoraFastFoods\\Admin\\Default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Scripts\\MenuFilter.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|solutionrelative:MealoraFastFoods\\Scripts\\MenuFilter.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A1D4C5B-0149-46F1-90D3-350C8085D894}|MealoraFastFoods\\MealoraFastFoods.csproj|solutionrelative:MealoraFastFoods\\Default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Default.aspx",
+              "RelativeDocumentMoniker": "MealoraFastFoods\\Default.aspx",
+              "ToolTip": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Default.aspx",
+              "RelativeToolTip": "MealoraFastFoods\\Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-04-27T12:58:11.955Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ManageOrders.aspx",
+              "DocumentMoniker": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Admin\\ManageOrders.aspx",
+              "RelativeDocumentMoniker": "MealoraFastFoods\\Admin\\ManageOrders.aspx",
+              "ToolTip": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Admin\\ManageOrders.aspx",
+              "RelativeToolTip": "MealoraFastFoods\\Admin\\ManageOrders.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-04-27T14:21:19.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Menu.aspx",
+              "DocumentMoniker": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Menu.aspx",
+              "RelativeDocumentMoniker": "MealoraFastFoods\\Menu.aspx",
+              "ToolTip": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Menu.aspx",
+              "RelativeToolTip": "MealoraFastFoods\\Menu.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-04-27T14:15:24.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ManageOrders.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Admin\\ManageOrders.aspx.cs",
+              "RelativeDocumentMoniker": "MealoraFastFoods\\Admin\\ManageOrders.aspx.cs",
+              "ToolTip": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Admin\\ManageOrders.aspx.cs",
+              "RelativeToolTip": "MealoraFastFoods\\Admin\\ManageOrders.aspx.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowD0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T14:35:38.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MyOrders.aspx",
+              "DocumentMoniker": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\MyOrders.aspx",
+              "RelativeDocumentMoniker": "MealoraFastFoods\\MyOrders.aspx",
+              "ToolTip": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\MyOrders.aspx",
+              "RelativeToolTip": "MealoraFastFoods\\MyOrders.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-04-27T14:19:27.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MyOrders.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\MyOrders.aspx.cs",
+              "RelativeDocumentMoniker": "MealoraFastFoods\\MyOrders.aspx.cs",
+              "ToolTip": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\MyOrders.aspx.cs",
+              "RelativeToolTip": "MealoraFastFoods\\MyOrders.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAB1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T14:33:54.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OrderDetails.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Admin\\OrderDetails.aspx.cs",
+              "RelativeDocumentMoniker": "MealoraFastFoods\\Admin\\OrderDetails.aspx.cs",
+              "ToolTip": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Admin\\OrderDetails.aspx.cs",
+              "RelativeToolTip": "MealoraFastFoods\\Admin\\OrderDetails.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T21:43:02.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OrderDetails.aspx",
+              "DocumentMoniker": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Admin\\OrderDetails.aspx",
+              "RelativeDocumentMoniker": "MealoraFastFoods\\Admin\\OrderDetails.aspx",
+              "ToolTip": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Admin\\OrderDetails.aspx",
+              "RelativeToolTip": "MealoraFastFoods\\Admin\\OrderDetails.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-10T21:42:34.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OrderDetails.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\OrderDetails.aspx.cs",
+              "RelativeDocumentMoniker": "MealoraFastFoods\\OrderDetails.aspx.cs",
+              "ToolTip": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\OrderDetails.aspx.cs",
+              "RelativeToolTip": "MealoraFastFoods\\OrderDetails.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T21:40:32.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OrderDetails.aspx",
+              "DocumentMoniker": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\OrderDetails.aspx",
+              "RelativeDocumentMoniker": "MealoraFastFoods\\OrderDetails.aspx",
+              "ToolTip": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\OrderDetails.aspx",
+              "RelativeToolTip": "MealoraFastFoods\\OrderDetails.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-10T21:37:49.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Site.Master",
+              "DocumentMoniker": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Site.Master",
+              "RelativeDocumentMoniker": "MealoraFastFoods\\Site.Master",
+              "ToolTip": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Site.Master",
+              "RelativeToolTip": "MealoraFastFoods\\Site.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-04-27T12:47:16.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Logout.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Logout.aspx.cs",
+              "RelativeDocumentMoniker": "MealoraFastFoods\\Logout.aspx.cs",
+              "ToolTip": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Logout.aspx.cs",
+              "RelativeToolTip": "MealoraFastFoods\\Logout.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T17:23:27.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Site.Master.cs",
+              "DocumentMoniker": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Site.Master.cs",
+              "RelativeDocumentMoniker": "MealoraFastFoods\\Site.Master.cs",
+              "ToolTip": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Site.Master.cs",
+              "RelativeToolTip": "MealoraFastFoods\\Site.Master.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T14:27:26.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Logout.aspx",
+              "DocumentMoniker": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Logout.aspx",
+              "RelativeDocumentMoniker": "MealoraFastFoods\\Logout.aspx",
+              "ToolTip": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Logout.aspx",
+              "RelativeToolTip": "MealoraFastFoods\\Logout.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-04-27T17:22:42.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AddEditMenuItem.aspx",
+              "DocumentMoniker": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Admin\\AddEditMenuItem.aspx",
+              "RelativeDocumentMoniker": "MealoraFastFoods\\Admin\\AddEditMenuItem.aspx",
+              "ToolTip": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Admin\\AddEditMenuItem.aspx",
+              "RelativeToolTip": "MealoraFastFoods\\Admin\\AddEditMenuItem.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-10T18:19:18.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "MealoraFastFoods\\Models\\CartItem.cs",
+              "ToolTip": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Models\\CartItem.cs",
+              "RelativeToolTip": "MealoraFastFoods\\Models\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T12:53:33.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ManageMenu.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Admin\\ManageMenu.aspx.cs",
+              "RelativeDocumentMoniker": "MealoraFastFoods\\Admin\\ManageMenu.aspx.cs",
+              "ToolTip": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Admin\\ManageMenu.aspx.cs",
+              "RelativeToolTip": "MealoraFastFoods\\Admin\\ManageMenu.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T17:51:49.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UserDAL.cs",
+              "DocumentMoniker": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\DAL\\UserDAL.cs",
+              "RelativeDocumentMoniker": "MealoraFastFoods\\DAL\\UserDAL.cs",
+              "ToolTip": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\DAL\\UserDAL.cs",
+              "RelativeToolTip": "MealoraFastFoods\\DAL\\UserDAL.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAADwv2YAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T12:55:48.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ManageMenu.aspx",
+              "DocumentMoniker": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Admin\\ManageMenu.aspx",
+              "RelativeDocumentMoniker": "MealoraFastFoods\\Admin\\ManageMenu.aspx",
+              "ToolTip": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Admin\\ManageMenu.aspx",
+              "RelativeToolTip": "MealoraFastFoods\\Admin\\ManageMenu.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-04-27T14:21:42.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AddEditMenuItem.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Admin\\AddEditMenuItem.aspx.cs",
+              "RelativeDocumentMoniker": "MealoraFastFoods\\Admin\\AddEditMenuItem.aspx.cs",
+              "ToolTip": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Admin\\AddEditMenuItem.aspx.cs",
+              "RelativeToolTip": "MealoraFastFoods\\Admin\\AddEditMenuItem.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T18:21:27.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Cart.aspx",
+              "DocumentMoniker": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Cart.aspx",
+              "RelativeDocumentMoniker": "MealoraFastFoods\\Cart.aspx",
+              "ToolTip": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Cart.aspx",
+              "RelativeToolTip": "MealoraFastFoods\\Cart.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-04-27T14:15:50.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MenuDAL.cs",
+              "DocumentMoniker": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\DAL\\MenuDAL.cs",
+              "RelativeDocumentMoniker": "MealoraFastFoods\\DAL\\MenuDAL.cs",
+              "ToolTip": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\DAL\\MenuDAL.cs",
+              "RelativeToolTip": "MealoraFastFoods\\DAL\\MenuDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T17:25:02.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Register.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Register.aspx.cs",
+              "RelativeDocumentMoniker": "MealoraFastFoods\\Register.aspx.cs",
+              "ToolTip": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Register.aspx.cs",
+              "RelativeToolTip": "MealoraFastFoods\\Register.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T14:32:17.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Register.aspx",
+              "DocumentMoniker": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Register.aspx",
+              "RelativeDocumentMoniker": "MealoraFastFoods\\Register.aspx",
+              "ToolTip": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Register.aspx",
+              "RelativeToolTip": "MealoraFastFoods\\Register.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-04-27T14:18:21.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "OrderConfirmation.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\OrderConfirmation.aspx.cs",
+              "RelativeDocumentMoniker": "MealoraFastFoods\\OrderConfirmation.aspx.cs",
+              "ToolTip": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\OrderConfirmation.aspx.cs",
+              "RelativeToolTip": "MealoraFastFoods\\OrderConfirmation.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T14:32:53.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "OrderConfirmation.aspx",
+              "DocumentMoniker": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\OrderConfirmation.aspx",
+              "RelativeDocumentMoniker": "MealoraFastFoods\\OrderConfirmation.aspx",
+              "ToolTip": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\OrderConfirmation.aspx",
+              "RelativeToolTip": "MealoraFastFoods\\OrderConfirmation.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-04-27T14:18:54.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Menu.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Menu.aspx.cs",
+              "RelativeDocumentMoniker": "MealoraFastFoods\\Menu.aspx.cs",
+              "ToolTip": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Menu.aspx.cs",
+              "RelativeToolTip": "MealoraFastFoods\\Menu.aspx.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAswEoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T14:29:40.909Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Login.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Login.aspx.cs",
+              "RelativeDocumentMoniker": "MealoraFastFoods\\Login.aspx.cs",
+              "ToolTip": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Login.aspx.cs",
+              "RelativeToolTip": "MealoraFastFoods\\Login.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T14:31:40.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Login.aspx",
+              "DocumentMoniker": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Login.aspx",
+              "RelativeDocumentMoniker": "MealoraFastFoods\\Login.aspx",
+              "ToolTip": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Login.aspx",
+              "RelativeToolTip": "MealoraFastFoods\\Login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-04-27T14:17:55.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Checkout.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Checkout.aspx.cs",
+              "RelativeDocumentMoniker": "MealoraFastFoods\\Checkout.aspx.cs",
+              "ToolTip": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Checkout.aspx.cs",
+              "RelativeToolTip": "MealoraFastFoods\\Checkout.aspx.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAkwDUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T14:31:02.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Checkout.aspx",
+              "DocumentMoniker": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Checkout.aspx",
+              "RelativeDocumentMoniker": "MealoraFastFoods\\Checkout.aspx",
+              "ToolTip": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Checkout.aspx",
+              "RelativeToolTip": "MealoraFastFoods\\Checkout.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-04-27T14:17:36.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Cart.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Cart.aspx.cs",
+              "RelativeDocumentMoniker": "MealoraFastFoods\\Cart.aspx.cs",
+              "ToolTip": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Cart.aspx.cs",
+              "RelativeToolTip": "MealoraFastFoods\\Cart.aspx.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAADwv0oAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T14:30:21.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "About.aspx",
+              "DocumentMoniker": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\About.aspx",
+              "RelativeDocumentMoniker": "MealoraFastFoods\\About.aspx",
+              "ToolTip": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\About.aspx",
+              "RelativeToolTip": "MealoraFastFoods\\About.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-04-28T13:37:14.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Models\\User.cs",
+              "RelativeDocumentMoniker": "MealoraFastFoods\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Models\\User.cs",
+              "RelativeToolTip": "MealoraFastFoods\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T12:52:35.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "MealoraFastFoods\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Models\\Order.cs",
+              "RelativeToolTip": "MealoraFastFoods\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T12:54:03.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "MealoraFastFoods\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Models\\Category.cs",
+              "RelativeToolTip": "MealoraFastFoods\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T14:05:47.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "OrderDAL.cs",
+              "DocumentMoniker": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\DAL\\OrderDAL.cs",
+              "RelativeDocumentMoniker": "MealoraFastFoods\\DAL\\OrderDAL.cs",
+              "ToolTip": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\DAL\\OrderDAL.cs",
+              "RelativeToolTip": "MealoraFastFoods\\DAL\\OrderDAL.cs",
+              "ViewState": "AgIAAL8AAAAAAAAAAAAswO4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T12:56:40.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\DAL\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "MealoraFastFoods\\DAL\\DatabaseHelper.cs",
+              "ToolTip": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\DAL\\DatabaseHelper.cs",
+              "RelativeToolTip": "MealoraFastFoods\\DAL\\DatabaseHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T12:55:26.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "CartDAL.cs",
+              "DocumentMoniker": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\DAL\\CartDAL.cs",
+              "RelativeDocumentMoniker": "MealoraFastFoods\\DAL\\CartDAL.cs",
+              "ToolTip": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\DAL\\CartDAL.cs",
+              "RelativeToolTip": "MealoraFastFoods\\DAL\\CartDAL.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAgwJYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T12:56:22.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Default.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Admin\\Default.aspx.cs",
+              "RelativeDocumentMoniker": "MealoraFastFoods\\Admin\\Default.aspx.cs",
+              "ToolTip": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Admin\\Default.aspx.cs",
+              "RelativeToolTip": "MealoraFastFoods\\Admin\\Default.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T14:34:45.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Admin\\Default.aspx",
+              "RelativeDocumentMoniker": "MealoraFastFoods\\Admin\\Default.aspx",
+              "ToolTip": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Admin\\Default.aspx",
+              "RelativeToolTip": "MealoraFastFoods\\Admin\\Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-04-27T14:20:54.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "MenuFilter.js",
+              "DocumentMoniker": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Scripts\\MenuFilter.js",
+              "RelativeDocumentMoniker": "MealoraFastFoods\\Scripts\\MenuFilter.js",
+              "ToolTip": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Scripts\\MenuFilter.js",
+              "RelativeToolTip": "MealoraFastFoods\\Scripts\\MenuFilter.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-01T21:14:15.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Default.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Default.aspx.cs",
+              "RelativeDocumentMoniker": "MealoraFastFoods\\Default.aspx.cs",
+              "ToolTip": "C:\\Users\\jackina\\Music\\workkk\\AZABE JACKINA\u0027S REALLIFE PROJECT -UVT333U25MPCSE0236\\MealoraFastFoods\\MealoraFastFoods\\Default.aspx.cs",
+              "RelativeToolTip": "MealoraFastFoods\\Default.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T14:28:38.066Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+﻿using System;
+using System.Web;
+using System.Web.UI;
+
+namespace MealoraFastFoods
+{
+    public partial class SiteMaster : MasterPage
+    {
+        protected void Page_Load(object sender, EventArgs e)
+        {
+            // Determine authentication and admin status
+            bool isAuthenticated = Page.User?.Identity?.IsAuthenticated ?? false;
+            bool isAdmin = false;
+
+            // Try roles provider; fallback to HttpContext
+            try
+            {
+                isAdmin = isAuthenticated && Page.User.IsInRole("Admin");
+            }
+            catch
+            {
+                isAdmin = isAuthenticated && (HttpContext.Current?.User?.IsInRole("Admin") ?? false);
+            }
+
+            // Update placeholders in the master page
+            AdminPlaceHolder.Visible = isAdmin;
+            LoggedInPlaceHolder.Visible = isAuthenticated;
+            LoggedOutPlaceHolder.Visible = !isAuthenticated;
+
+            if (isAuthenticated)
+            {
+                UserNameLiteral.Text = Page.User.Identity.Name;
+            }
+        }
+    }
+}

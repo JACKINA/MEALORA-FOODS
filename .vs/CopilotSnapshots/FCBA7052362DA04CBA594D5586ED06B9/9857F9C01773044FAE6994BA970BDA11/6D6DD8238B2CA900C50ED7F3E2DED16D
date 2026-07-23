@@ -1,0 +1,29 @@
+﻿using System;
+using MealoraFastFoods.Models;
+
+namespace MealoraFastFoods
+{
+    public partial class SiteMaster : System.Web.UI.MasterPage
+    {
+        protected void Page_Load(object sender, EventArgs e)
+        {
+            if (Session["User"] != null)
+            {
+                User currentUser = (User)Session["User"];
+                UserNameLiteral.Text = currentUser.FullName ?? currentUser.Username;
+                LoggedInPlaceHolder.Visible = true;
+                LoggedOutPlaceHolder.Visible = false;
+                if (currentUser.Role == "Admin")
+                    AdminPlaceHolder.Visible = true;
+                else
+                    AdminPlaceHolder.Visible = false;
+            }
+            else
+            {
+                LoggedInPlaceHolder.Visible = false;
+                LoggedOutPlaceHolder.Visible = true;
+                AdminPlaceHolder.Visible = false;
+            }
+        }
+    }
+}

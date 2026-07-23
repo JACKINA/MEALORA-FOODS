@@ -1,0 +1,203 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.master.cs" Inherits="MealoraFastFoods.SiteMaster" %>
+
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mealora Fast Foods</title>
+    <link href="css/bootstrap.css" rel="stylesheet" />
+    <link href="css/style.css" rel="stylesheet" />
+    <link href="css/responsive.css" rel="stylesheet" />
+    <link href="css/font-awesome.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>
+        body {
+            background-color: #FFF8E7; /* cream */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        /* White cards */
+        .card, .box, .offer_box, .food_section .box {
+            background-color: #ffffff;
+            border: none;
+            border-radius: 1rem;
+            box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.05);
+            margin-bottom: 1.5rem;
+        }
+        /* Gold buttons – all primary and action buttons */
+        .btn-gold, .btn-primary, .btn-success, .order_online, .btn1, .btn-box .btn1,
+        input[type="submit"].btn, a.btn-primary, .cart_link, .user_option .order_online,
+        .btn-outline-secondary, .btn-outline-danger {
+            background-color: #F4B223 !important;
+            border-color: #F4B223 !important;
+            color: #000 !important;
+            transition: all 0.3s ease;
+        }
+        .btn-gold:hover, .btn-primary:hover, .btn-success:hover, .order_online:hover,
+        .btn1:hover, .btn-box .btn1:hover, a.btn-primary:hover, .cart_link:hover,
+        .user_option .order_online:hover, .btn-outline-secondary:hover, .btn-outline-danger:hover {
+            background-color: #e0a01c !important;
+            border-color: #e0a01c !important;
+            color: #000 !important;
+        }
+        /* Total price green */
+        .total-price, .grand-total, #TotalLabel, #SubtotalLabel, #TaxLabel {
+            color: #28A745 !important;
+            font-weight: bold;
+        }
+        /* Empty cart large gold icon */
+        .empty-cart-icon {
+            font-size: 5rem;
+            color: #F4B223;
+            display: block;
+            margin-bottom: 1rem;
+        }
+        /* Black navbar */
+        .header_section {
+            background-color: #000000 !important;
+        }
+        .navbar-brand span {
+            color: #F4B223 !important;
+            font-weight: bold;
+        }
+        .nav-link {
+            color: #fff !important;
+        }
+        .nav-link:hover {
+            color: #F4B223 !important;
+        }
+        footer {
+            background-color: #000000;
+            color: #fff;
+            padding: 2rem 0;
+            margin-top: 2rem;
+        }
+        footer a {
+            color: #F4B223;
+        }
+        /* Cart icon size inside buttons */
+        .btn-gold .fa-shopping-cart, .btn-gold i[class*="fa"] {
+            font-size: 1.2rem;
+            vertical-align: middle;
+        }
+        /* Remove any background from the cart link */
+        .cart_link {
+           background-color: transparent !important;
+           padding: 0 !important;
+           border-radius: 0 !important;
+           box-shadow: none !important;
+        }
+
+        /* Ensure the SVG itself has no background */
+        .cart_link svg {
+             background: transparent;
+             fill: #F4B223;  /* optional – change icon color to gold */
+        }
+    </style>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <header class="header_section">
+            <div class="container">
+                <nav class="navbar navbar-expand-lg custom_nav-container">
+                    <a class="navbar-brand" href="Default.aspx"><span>Mealora</span></a>
+                    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent">
+                        <span class=""> </span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav mx-auto">
+                            <li class="nav-item"><a class="nav-link" href="Default.aspx">Home</a></li>
+                            <li class="nav-item"><a class="nav-link" href="Menu.aspx">Menu</a></li>
+                            <li class="nav-item"><a class="nav-link" href="Cart.aspx">Cart</a></li>
+                            <li class="nav-item"><a class="nav-link" href="MyOrders.aspx">My Orders</a></li>
+                            <asp:PlaceHolder runat="server" ID="AdminPlaceHolder" Visible="false">
+                                <li class="nav-item dropdown">
+                                    <a class="nav-link dropdown-toggle" href="#">Admin</a>
+                                    <ul class="dropdown-menu">
+                                        <li><a class="dropdown-item" href="Admin/Default.aspx">Dashboard</a></li>
+                                        <li><a class="dropdown-item" href="Admin/ManageMenu.aspx">Manage Menu</a></li>
+                                        <li><a class="dropdown-item" href="Admin/ManageOrders.aspx">Manage Orders</a></li>
+                                    </ul>
+                                </li>
+                            </asp:PlaceHolder>
+                        </ul>
+                        <div class="user_option">
+                            <asp:PlaceHolder ID="LoggedInPlaceHolder" runat="server" Visible="false">
+                                <a href="#" class="user_link"><i class="fa fa-user"></i> <asp:Literal ID="UserNameLiteral" runat="server"></asp:Literal></a>
+                                <a href="Logout.aspx" class="order_online">Logout</a>
+                            </asp:PlaceHolder>
+                            <asp:PlaceHolder ID="LoggedOutPlaceHolder" runat="server" Visible="false">
+                                <a href="Login.aspx" class="user_link"><i class="fa fa-user"></i></a>
+                                <a href="Login.aspx" class="order_online">Login</a>
+                                <a href="Register.aspx" class="order_online">Register</a>
+                            </asp:PlaceHolder>
+                            <a href="Cart.aspx" class="cart_link">
+                                <svg version="1.1" viewBox="0 0 456.029 456.029" style="width:20px;"><path d="M345.6,338.862c-29.184,0-53.248,23.552-53.248,53.248c0,29.184,23.552,53.248,53.248,53.248c29.184,0,53.248-23.552,53.248-53.248C398.336,362.926,374.784,338.862,345.6,338.862z"/><path d="M439.296,84.91c-1.024,0-2.56-0.512-4.096-0.512H112.64l-5.12-34.304C104.448,27.566,84.992,10.67,61.952,10.67H20.48C9.216,10.67,0,19.886,0,31.15c0,11.264,9.216,20.48,20.48,20.48h41.472c2.56,0,4.608,2.048,5.12,4.608l31.744,216.064c4.096,27.136,27.648,47.616,55.296,47.616h212.992c26.624,0,49.664-18.944,55.296-45.056l33.28-166.4C457.728,97.71,450.56,86.958,439.296,84.91z"/><path d="M215.04,389.55c-1.024-28.16-24.576-50.688-52.736-50.688c-29.696,1.536-52.224,26.112-51.2,55.296c1.024,28.16,24.064,50.688,52.224,50.688h1.024C193.536,443.31,216.576,418.734,215.04,389.55z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </header>
+
+        <main class="container mt-4">
+            <asp:ContentPlaceHolder ID="MainContent" runat="server"></asp:ContentPlaceHolder>
+        </main>
+
+        <footer class="footer_section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4 footer-col">
+                        <div class="footer_contact">
+                            <h4>Contact Us</h4>
+                            <div class="contact_link_box">
+                                <a href="#"><i class="fa fa-map-marker"></i> Kampala, Uganda</a>
+                                <a href="#"><i class="fa fa-phone"></i> +256 767749985</a>
+                                <a href="#"><i class="fa fa-envelope"></i> info@mealora.ug</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 footer-col">
+                        <div class="footer_detail">
+                            <a href="Default.aspx" class="footer-logo">Mealora</a>
+                            <p>Delicious meals, fast delivery across Uganda.</p>
+                            <div class="footer_social">
+                                <a href="#"><i class="fa fa-facebook"></i></a>
+                                <a href="#"><i class="fa fa-twitter"></i></a>
+                                <a href="#"><i class="fa fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 footer-col">
+                        <h4>Opening Hours</h4>
+                        <p>Everyday<br>10:00 AM - 10:00 PM</p>
+                    </div>
+                </div>
+                <div class="footer-info text-center mt-3">
+                    <p>&copy; <%= DateTime.Now.Year %> Mealora Fast Foods. All Rights Reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </form>
+
+    <script src="js/jquery-3.4.1.min.js"></script>
+    <script src="js/bootstrap.js"></script>
+    <script src="js/custom.js"></script>
+     <script>
+    $(document).ready(function () {
+        // for menu filtering
+        var $grid = $('.grid').isotope({
+            itemSelector: '.col-sm-6',
+            layoutMode: 'fitRows'
+        });
+        $('.filters_menu li').click(function () {
+            $('.filters_menu li').removeClass('active');
+            $(this).addClass('active');
+            var filterValue = $(this).attr('data-filter');
+            $grid.isotope({ filter: filterValue });
+        });
+    });
+    </script>
+    
+</body>
+</html>
